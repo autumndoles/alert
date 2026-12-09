@@ -1,3 +1,3 @@
 const intervalId = setInterval(() => {
   alert("VERITY?");
-}, 1000);
+}, 60000);
